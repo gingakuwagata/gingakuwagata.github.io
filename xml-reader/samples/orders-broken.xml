@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XMLReader の審査と試用のための架空の注文データ（壊れた例）です。店名、品名、人名、住所はすべて作りものです。 -->
+<orders shop="Sample Stationery" exportedAt="2026-12-01T09:00:00+09:00">
+  <order id="A-1001">
+    <date>2026-11-28</date>
+    <customer>Hanako Sample</customer>
+    <city>Sample City</city>
+    <items>
+      <item sku="NB-01">
+        <name>Dot grid notebook</name>
+        <quantity>2</quantity>
+        <price currency="JPY">480</price>
+      </item>
+      <item sku="PN-05">
+        <name>Gel pen, black</name>
+        <quantity>3</quantity>
+        <price currency="JPY">150</price>
+      </item>
+    </items>
+    <total currency="JPY">1410</total>
+    <status>shipped</status>
+  </order>
+  <order id="A-1002">
+    <date>2026-11-29</date>
+    <customer>Taro Example</customer>
+    <city>Example Town</cty>
+    <items>
+      <item sku="ST-12">
+        <name>Washi tape
